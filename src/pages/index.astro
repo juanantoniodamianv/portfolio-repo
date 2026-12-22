@@ -16,10 +16,10 @@ import PortfolioPreview from "../components/PortfolioPreview.astro";
 import ContactCTA from "../components/ContactCTA.astro";
 import Skills from "../components/Skills.astro";
 
-// Content Fetching: List four most recent work projects
+// Content Fetching: List the most recent work experiences
 const projects = (await getCollection("work"))
   .sort((a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf())
-  .slice(0, 5);
+  .slice(0, 6);
 
 // Full Astro Component Syntax:
 // https://docs.astro.build/core-concepts/astro-components/
@@ -31,15 +31,15 @@ const projects = (await getCollection("work"))
       <header class="hero">
         <Hero
           title="I'M TONIO"
-          tagline="your end-to-end software development partner"
+          tagline="Senior Software Engineer building production systems for operations and dispatch"
           align="start"
         >
           <div class="roles">
             <Pill>
-              <Icon icon="rocket-launch" size="1.33em" />9+ Years of Experience
+              <Icon icon="rocket-launch" size="1.33em" />10+ Years of Experience
             </Pill>
             <Pill>
-              <Icon icon="code" size="1.33em" />Full Stack Development
+              <Icon icon="code" size="1.33em" />Senior Software Engineer
             </Pill>
           </div>
         </Hero>
@@ -59,7 +59,7 @@ const projects = (await getCollection("work"))
       <section class="section with-background with-cta">
         <header class="section-header stack gap-2 lg:gap-4">
           <h3>Highlighted Experiences</h3>
-          <p>Take a look at some of my featured work from the past few years</p>
+          <p>Recent product and systems work across operations, integrations, and production delivery</p>
         </header>
 
         <div class="gallery">
